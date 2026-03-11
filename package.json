@@ -1,0 +1,9 @@
+{
+  "name": "bizmap-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix bizmap",
+    "build": "npm run build --prefix bizmap",
+    "start": "npm start --prefix bizmap"
+  }
+}
