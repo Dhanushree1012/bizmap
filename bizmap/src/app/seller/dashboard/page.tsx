@@ -25,8 +25,9 @@ export default function SellerDashboard() {
     latitude: 12.9716,
     longitude: 77.5946,
     rent: 0,
-    size_sqft: 0,
+    size: 0,
     infrastructure_score: 5,
+    competition_score: 5,
     seller_id: ''
   })
 
@@ -95,8 +96,9 @@ export default function SellerDashboard() {
           latitude: 12.9716,
           longitude: 77.5946,
           rent: 0,
-          size_sqft: 0,
+          size: 0,
           infrastructure_score: 5,
+          competition_score: 5,
           seller_id: user?.id || ''
         })
       }
@@ -331,7 +333,7 @@ export default function SellerDashboard() {
                       </div>
                       <div className="space-y-2 text-sm text-gray-600">
                         <p><span className="font-medium">Location:</span> {shop.location}</p>
-                        <p><span className="font-medium">Size:</span> {shop.size_sqft} sq ft</p>
+                        <p><span className="font-medium">Size:</span> {shop.size} sq ft</p>
                         <p><span className="font-medium">Rent:</span> ₹{shop.rent.toLocaleString()}/month</p>
                         <p><span className="font-medium">Infrastructure:</span> {shop.infrastructure_score}/10</p>
                         {shop.financials && (
